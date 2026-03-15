@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">F1RaceHub</string>
+
+    <string-array name="countries">
+        <item>Colombia</item>
+        <item>México</item>
+        <item>España</item>
+        <item>Argentina</item>
+        <item>Brasil</item>
+        <item>Estados Unidos</item>
+    </string-array>
+</resources>
